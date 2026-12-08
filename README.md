@@ -55,5 +55,3 @@ Le predizioni vengono riportate sulla scala fisica originale tramite trasformazi
 * **Pinball Loss & Empirical Coverage (80%):** calibrazione dell'intervallo di confidenza $[q_{0.1}, q_{0.9}]$.
 
 ---
-├── .gitignore
-└── README.md
